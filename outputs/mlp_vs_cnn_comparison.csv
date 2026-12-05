@@ -1,0 +1,7 @@
+,MLP,CNN
+Training accuracy (%),67.8,84.14666666666666
+Validation accuracy (%),52.2,70.12
+Test accuracy (%),51.87,70.41
+Training loss,0.9005,0.4582399058130052
+Validation loss,1.5396,0.97371595287323
+Trainable parameters,1707274.0,60362.0
